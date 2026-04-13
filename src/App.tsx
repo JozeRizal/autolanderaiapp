@@ -20,15 +20,15 @@ import {
   Settings,
   Key
 } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { ScrollArea } from "@/components/ui/scroll-area";
-import { Label } from "@/components/ui/label";
-import { Badge } from "@/components/ui/badge";
-import { Toaster } from "@/components/ui/sonner";
+import { Button } from "./components/ui/button.tsx";
+import { Input } from "./components/ui/input.tsx";
+import { Textarea } from "./components/ui/textarea.tsx";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "./components/ui/card.tsx";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "./components/ui/tabs.tsx";
+import { ScrollArea } from "./components/ui/scroll-area.tsx";
+import { Label } from "./components/ui/label.tsx";
+import { Badge } from "./components/ui/badge.tsx";
+import { Toaster } from "./components/ui/sonner.tsx";
 import { 
   Dialog, 
   DialogContent, 
@@ -36,7 +36,7 @@ import {
   DialogFooter, 
   DialogHeader, 
   DialogTitle 
-} from "@/components/ui/dialog";
+} from "./components/ui/dialog.tsx";
 import { toast } from "sonner";
 import ReactMarkdown from "react-markdown";
 import { generateLandingPage, LandingPageInput, LandingPageResult, getEffectiveApiKey } from "@/lib/gemini";
